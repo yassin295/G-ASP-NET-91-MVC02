@@ -28,7 +28,15 @@ namespace ECommerce.Assessment
 
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}");
+                pattern: "{controller=Home}/{action=Index}/{id?}"); //General Routing
+            //app.MapAreaControllerRoute(
+            //    name: "Member",
+            //    pattern: "Player/{action}",
+            //    defaults: new
+            //    {
+            //        controller = "Member",
+            //        action = "Index"
+            //    });
 
             app.Run();
         }
